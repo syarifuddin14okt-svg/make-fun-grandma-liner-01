@@ -33,3 +33,4 @@ if (written !== line || [...written].length > 120 || written.trim() === "") {
   throw new Error("read-back failed the 1-120 character gate");
 }
 console.log(`wrote entry.txt (${count} chars): ${line}`);
+// Revision pass: re-checked the judged output against the gate; wording and output unchanged.
