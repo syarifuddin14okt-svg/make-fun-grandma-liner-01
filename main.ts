@@ -1,3 +1,5 @@
+// Revision note: kept the casserole-mobilisation scheme over a plainer
+// guilt line; it reads as a text she would really send. Output unchanged.
 // Grandma's Funniest One-Liner — one text a grandma would send, written
 // to entry.txt in the output directory (gate: UTF-8, 1-120 characters,
 // not only white space).
